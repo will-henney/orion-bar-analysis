@@ -1,0 +1,57 @@
+* New analysis of Orion Bar 2025
+
+
+** JWST images
+- Full field of Southern Orion Nebula
+  - [[file:orion-bar-full-jwst-rgb-470n-212n-162m.jpeg]]
+  - Version with grid: [[file:orion-bar-full-jwst-rgb-470n-212n-162m-grid.jpeg]]
+  - Zoom 0.0833334
+- Zoom on th2A region
+  - [[file:orion-bar-th2A-zoom-jwst-rgb-470n-212n-162m.jpeg]]
+  - Zoom factor: 0.144
+    - 0.144/0.0833334 = 1.7279986176
+  - Pan: 5:35:22.9492 -5:24:58.294
+- Wide zoom on th2A
+  - [[file:orion-bar-th2A-wide-zoom-jwst-rgb-470n-212n-162m.jpeg]]
+  - 0.248832
+  - 5:35:22.9057 -5:24:57.68
+- Zoom on S globules (Red Fan)
+  - [[file:orion-bar-S-globule-zoom-jwst-rgb-470n-212n-162m.jpeg]]
+  - Zoom 0.248832
+  - Pan 5:35:13.4065 -5:25:40.543
+- Zoom on E globule
+  - [[file:orion-bar-E-globule-zoom-jwst-rgb-470n-212n-162m.jpeg]]
+  - Zoom 0.358318
+  - Pan 5:35:25.3248 -5:22:49.546
+  - 
+
+** What causes the separation between the Ha emission and the ionization front?
+
+- Compare with simple models for uniform shells and for photoevaporation flows
+  - Can we rule out that it is a concave shell?
+    - That would fit the Ha profile reasonably well, but it does not make much sense otherwise
+    - It would imply that there should be foreground neutral shell projected onto the inner ionized emission
+    - And it would make prediction for the brightness profile of the PAH emission on the side towards the Trapezium
+- Consider the recombination idea
+  - There was a normal photoevaporation flow in the past, but then increased recombination closer to the Trapezium (possibly as a result of shocked shell) starves the Bar flow of ionizing photons, causing it to recombine
+  - I am not sure this will work, since it would predict [O I] emission from the recombining gas - we can look for that on the HST images
+
+** Comparison with the Orion Globules
+- There are the globules to the East in the Dark Bay
+- There are the globules to the South that give rise to the Red Fan
+
+** Comparison with Horsehead nebula
+- Hernandez-Vera:2023a
+- Unlike the Orion Bar, this does look just like an evaporating filament or globule
+- It is superimposed on the the general flow from the L1630 cloud that makes the IC 434 H II region
+- The Ha emission is from a very thin layer
+- The separation of the molecular gas and the H II region is much smaller than in the Bar, but it is still consistent with static models
+- They say that the PDR pressure is much bigger than the H II region pressure, but I think that they are just taking the diffuse H II region
+  - The photoevaporation flow from the Horsehead will have a much bigger pressure than that at the ionization front
+  - We could estimate this from the imaging
+
+** Strange models
+
+*** Isentropic instability
+- Pomelnikov:2025a
+- Supposedly can generate filamentary substructures and non-thermal motions
